@@ -65,7 +65,7 @@ Learning Outcomes
 ### Clothes Quality Demo
 ![Clothes Demo](clothes-demo.jpg)
 
-### Food Quality Demo
+### Fruit Quality Demo
 ![Food Demo](food-demo.jpg)
 
 ### Poha Quality Demo
