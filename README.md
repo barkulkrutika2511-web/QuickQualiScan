@@ -57,3 +57,16 @@ Learning Outcomes
 - Working with Python and JSON
 - Exploring cloud computing
 - Learning about machine learning applications
+
+
+
+## Demo Screenshots
+
+### Clothes Quality Demo
+![Clothes Demo](clothes-demo.jpg)
+
+### Food Quality Demo
+![Food Demo](food-demo.jpg)
+
+### Poha Quality Demo
+![Poha Demo](food-demo-poha.jpg)
