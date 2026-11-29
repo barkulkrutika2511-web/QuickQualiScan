@@ -70,3 +70,9 @@ Learning Outcomes
 
 ### Poha Quality Demo
 ![Poha Demo](food-demo-poha.jpg)
+
+
+
+## Live Demo
+
+[Open QuickQualiScan Demo](https://y4kklksiwsvl2aajzp5cnldwzm0mrbuz.lambda-url.ap-southeast-2.on.aws/)
